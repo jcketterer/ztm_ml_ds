@@ -7,7 +7,7 @@ Notebooks and exercises from the [Zero To Mastery Complete A.I., Machine Learnin
 | Section | Folder | Status |
 |---|---|---|
 | Pandas | [pandas/](pandas/) | Done: intro notebook, exercises and solutions |
-| NumPy | [numpy/](numpy/) | In progress: intro notebook done, exercises still to do |
+| NumPy | [numpy/](numpy/) | Done: intro notebook, exercises and solutions |
 | Matplotlib | n/a | Not started |
 
 ### pandas/
@@ -20,7 +20,7 @@ Notebooks and exercises from the [Zero To Mastery Complete A.I., Machine Learnin
 ### numpy/
 
 - [introduction-to-numpy.ipynb](numpy/introduction-to-numpy.ipynb): ndarray data types and attributes, creating arrays, random seeds, viewing and indexing, arithmetic and broadcasting, aggregation, reshaping and transposing, dot product, comparison operators, sorting, and a practical example using images
-- [exercise/numpy-exercises.ipynb](numpy/exercise/numpy-exercises.ipynb): the course exercises (not yet completed)
+- [exercise/numpy-exercises.ipynb](numpy/exercise/numpy-exercises.ipynb): the course exercises, with my attempts
 - [solution/numpy-exercises-solutions.ipynb](numpy/solution/numpy-exercises-solutions.ipynb): the reference solutions
 - [images/](numpy/images/): the images used in the practical example
 

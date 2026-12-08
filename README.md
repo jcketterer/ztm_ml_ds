@@ -8,7 +8,7 @@ Notebooks and exercises from the [Zero To Mastery Complete A.I., Machine Learnin
 |---|---|---|
 | Pandas | [pandas/](pandas/) | Done: intro notebook, exercises and solutions |
 | NumPy | [numpy/](numpy/) | Done: intro notebook, exercises and solutions |
-| Matplotlib | n/a | Not started |
+| Matplotlib | [matplotlib/](matplotlib/) | In progress: intro notebook |
 
 ### pandas/
 
@@ -23,6 +23,10 @@ Notebooks and exercises from the [Zero To Mastery Complete A.I., Machine Learnin
 - [exercise/numpy-exercises.ipynb](numpy/exercise/numpy-exercises.ipynb): the course exercises, with my attempts
 - [solution/numpy-exercises-solutions.ipynb](numpy/solution/numpy-exercises-solutions.ipynb): the reference solutions
 - [images/](numpy/images/): the images used in the practical example
+
+### matplotlib/
+
+- [introduction-to-matplotlib.ipynb](matplotlib/introduction-to-matplotlib.ipynb): first plots, and three ways to create a figure and axes (`plt.subplots()` is the recommended one)
 
 ## Setup
 
